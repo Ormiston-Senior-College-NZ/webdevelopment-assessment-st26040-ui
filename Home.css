@@ -5,13 +5,14 @@ body {
     color: #ffffff; 
 }
 
-
 header {
-    background-color: #6899bf;
+    background-color: #315c88;
     color: #ffffff;
     text-align: center;
     padding: 15px;
     border-radius: 8px;
+    position: sticky;
+    top: 0;
 }
 
 .intro {
@@ -33,6 +34,7 @@ header {
     margin-top: 30px;
 }
 
+
 .pod {
     background-color: #6899bf; 
     border: 2px solid #5a84a3;
@@ -41,6 +43,13 @@ header {
     text-align: center;
     border-radius: 8px;
     color: #000000; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+
+.pod:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
 }
 
 .pod h3 {
